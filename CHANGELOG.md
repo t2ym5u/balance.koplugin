@@ -6,6 +6,18 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.4.0] - 2026-12-09
+
+### Added
+- Records (menu → Records): puzzles solved per difficulty and the streak of
+  days with a puzzle solved. Only a right guess counts.
+
+### Changed
+- Picks up game-common 1.24.0: the shared Display setting (larger text,
+  thicker grid lines, landscape controls on the left), Records and Daily
+  Challenge solves, board zoom where cells are small.
+
+
 ## [1.3.14] - 2026-12-09
 
 ### Changed

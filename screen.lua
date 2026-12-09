@@ -203,6 +203,14 @@ function BalanceScreen:onGuess()
     }
 end
 
+-- Records (game-common's puzzle_stats.lua): nil until the player solves the
+-- puzzle; only a right guess counts, by difficulty (no clock,
+-- no hint here).
+function BalanceScreen:solveRecord()
+    if not self.board.won then return nil end
+    return { level = self.board.preset }
+end
+
 function BalanceScreen:isRoundOver()
     return (self.board.won or self.board.lost) and true or false
 end
